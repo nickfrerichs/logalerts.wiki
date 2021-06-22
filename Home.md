@@ -1,19 +1,16 @@
 # Logalerts
-Logalerts is an adhoc framework originally created to address a need to quickly begin alerting on events contained in log files. 
+Logalerts was created to address a need to alert on events contained in log files. 
 
-The framework is intended to strike a balance between flexibility in what is required to create an alert and agility in how quickly an alert 
-can be created. I created this to be able to leverage my existing Python knowledge in lieu of learning the query langauge/syntax of a more 
-heavyweight, full featured log aggregation product. Writing your own python code is required to make use of the framework.
-
+It was created to leverage existing Python knowledge in lieu of learning the query langauge/syntax of a full featured log aggregation app.
 
 
 ## Overview
-The framework provides classes that can be used to develop your own logreaders and logmonitors.
+A loose framework provides classes that can be used to develop logreaders and logmonitors.
 
-logreaders: They read raw text files and produce a python dict of all "interesting" log entries, logs are discarded once read. Only
+logreaders: Read raw text files and produce a python dict of all "interesting" log entries, logs are discarded once read. Only
 new log entries are read at each scan.
 
-logmonitors: They subscribe to one or more readers and decide if and when alerts should be sent. State (and dynamic state) data 
+logmonitors: Subscribe to one or more readers and decide if and when alerts should be sent. State (and dynamic state) data 
 is made available to store information that remains available to the reader in subsequent runs. This is needed because actual log
 data is discarded once read.
 
