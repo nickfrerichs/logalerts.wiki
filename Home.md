@@ -1,5 +1,5 @@
 # Logalerts
-Logalerts was created to address a need to alert on events contained in log files. 
+Logalerts was created to address a need to alert on events contained in log files (specifically rsyslog on linux). 
 
 It was created to leverage existing Python knowledge in lieu of learning the query langauge/syntax of a full featured log aggregation app.
 
